@@ -1,3 +1,8 @@
+################################################################
+## Get Economic Variables: Unemployment
+## Authors: M. Kolak, ...
+## Last Updated: 12/7/2026
+################################################################
 
 # Set the working directory to the specified path
 setwd("~/Box Sync/HEROP Lab/Active Funded Grants/Oeps Data/OEPS Data - Updates/Scripts")
