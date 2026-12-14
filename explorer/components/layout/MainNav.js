@@ -60,6 +60,7 @@ export default function MainNav() {
               <MenuPositioner alignOffset={-4}>
                 <MenuPopup>
                   <MenuItem onClick={() => router.push('/download')}>Download</MenuItem>
+                  <MenuItem onClick={() => router.push('/download/interactive')}>Interactive Download</MenuItem>
                 </MenuPopup>
               </MenuPositioner>
             </MenuPortal>

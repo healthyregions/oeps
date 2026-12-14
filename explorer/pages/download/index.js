@@ -17,8 +17,11 @@ export default function Download() {
       <main className={styles.main}>
         <h1 className={styles.title}>Data Access</h1>
         <Gutter em={1} />
-        <p>There are many different ways to download or access OEPS data, find the one that works best for you. You may also be interested in our <Link href="/codeResources">code resources</Link> page with notebooks and tutorials.</p>
+        <p>There are many different ways to download or access OEPS data, find the one that works best for you. Use static packages or CSVs for curated full files, or the <Link href="/download/interactive">interactive download</Link> to build a filtered BigQuery-backed subset. You may also be interested in our <Link href="/codeResources">code resources</Link> page with notebooks and tutorials.</p>
         <div className={styles.downloadsContainer}>
+          <div>
+            <Link className={styles.fullDownload} href="/download/interactive"><span>Interactive<br/>Download</span></Link>
+          </div>
           <div>
             <Link className={styles.fullDownload} href="#data-packages"><span>Aggregated<br/>Data<br/>Packages</span></Link>
           </div>
@@ -41,6 +44,18 @@ export default function Download() {
             <h2 style={{marginTop:0}}>Direct Download</h2>
           </div>
           <div className="col-xs-12 col-md-8 col-lg-9">
+            <h3 id="interactive-download">Interactive Download</h3>
+            <p>
+              Need a custom subset instead of a full package? Use the{" "}
+              <Link href="/download/interactive">interactive download</Link> to
+              choose a package era (Historic, DSuite2018, or DSuite2023), spatial
+              scale, and theme or variables, then download a zip with one CSV from
+              a constrained BigQuery query. This is separate from the static
+              aggregated packages and raw year CSVs below, which are pre-built
+              files. For SQL or other clients against the warehouse, see{" "}
+              <Link href="#big-query">Google BigQuery</Link> under Programmatic
+              Access.
+            </p>
             <h3 id="data-packages">Aggregated Data Packages</h3>
             <p>OEPS contains data for 300+ variables split across 50+ CSV files, at 4 different geography levels (state, county, tract, and zip-code tabulation area). The scope of this content can make data access complex, so we have created two consolidated data packages (<Link href="#dsuite-2018">DSuite2018</Link> and <Link href="#dsuite-2023">DSuite2023</Link>) to make it as easy as possible to get started. You can download an all-scales package or a smaller package for a single spatial scale. Each package contains:</p>
             <ul>
