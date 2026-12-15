@@ -272,7 +272,39 @@ The workflow runs:
   run: flask build-docs --bq-only
 ```
 
-This ensures the documentation stays in sync with the registry without requiring BigQuery credentials in the CI environment.
+Schema documentation generation does **not** require BigQuery credentials. Uploading real tables does (see below).
+
+## Automated table uploads in CI/CD
+
+On pushes to `main` (and `workflow_dispatch` on `main`) that touch `backend/oeps/registry/**` or `backend/oeps/data/**`, the same **Generate Derived Data** workflow also runs:
+
+```shell
+flask bigquery-upload --check-credentials
+flask bigquery-upload --overwrite
+```
+
+That refreshes every registry table source in the `tabular` dataset so interactive download and SQL users see current CSVs. Pull requests do **not** upload to BigQuery.
+
+### GitHub secrets required
+
+Configure these repository secrets (Method 2 above). Do **not** set `BQ_CREDENTIALS_FILE_PATH` in Actions.
+
+| Secret | Notes |
+| --- | --- |
+| `BQ_PROJECT_ID` | Usually `oeps-391119` |
+| `BQ_CREDENTIALS_PRIVATE_KEY_ID` | From the service-account JSON |
+| `BQ_CREDENTIALS_PRIVATE_KEY` | Full PEM; multiline secret is fine, or a single line with `\n` escapes |
+| `BQ_CREDENTIALS_CLIENT_EMAIL` | Service account email |
+| `BQ_CREDENTIALS_CLIENT_ID` | From the JSON |
+| `BQ_CREDENTIALS_AUTH_URI` | Typically `https://accounts.google.com/o/oauth2/auth` |
+| `BQ_CREDENTIALS_TOKEN_URI` | Typically `https://oauth2.googleapis.com/token` |
+| `BQ_CREDENTIALS_AUTH_PROVIDER_X509_CERT_URL` | Typically `https://www.googleapis.com/oauth2/v1/certs` |
+| `BQ_CREDENTIALS_CLIENT_X509_CERT_URL` | From the JSON |
+| `BQ_CREDENTIALS_UNIVERSE_DOMAIN` | Typically `googleapis.com` |
+
+Until these secrets exist, the BigQuery upload step on `main` will fail. Docs/explorer steps can still succeed earlier in the same workflow.
+
+After adding or rotating secrets, run **Generate Derived Data** with `workflow_dispatch` on `main` and confirm the upload step prints `ok` then completes the overwrite.
 
 ## Implementation Details
 
