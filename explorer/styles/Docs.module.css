@@ -235,8 +235,10 @@
 .downloadsContainer {
     display: flex;
     flex-direction: row;
-    height: 177px;
+    flex-wrap: wrap;
+    min-height: 177px;
     vertical-align: middle;
+    gap: 0;
 }
 
 .downloadButton {
