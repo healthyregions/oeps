@@ -11,143 +11,143 @@
         49.295128
       ],
       "tables": {
-        "state-2025__county-2025": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_4A59FD.csv",
-          "type": "characteristic",
-          "join": "HEROP_ID"
-        },
-        "state-2018__county-2023__zcta-2023__tract-2023": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_13436F.csv",
-          "type": "characteristic",
-          "join": "HEROP_ID"
-        },
-        "state-2019": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_FB2DA4.csv",
-          "type": "characteristic",
-          "join": "HEROP_ID"
-        },
-        "state-2022__county-2024": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_E571C0.csv",
-          "type": "characteristic",
-          "join": "HEROP_ID"
-        },
-        "state-2020": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_F32BBC.csv",
-          "type": "characteristic",
-          "join": "HEROP_ID"
-        },
-        "state-2024": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_370E4C.csv",
+        "state-2017": {
+          "file": "_D96358.csv",
           "type": "characteristic",
           "join": "HEROP_ID"
         },
         "state-2022": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_59E7E6.csv",
-          "type": "characteristic",
-          "join": "HEROP_ID"
-        },
-        "state-2024__county-2019": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_B67A86.csv",
-          "type": "characteristic",
-          "join": "HEROP_ID"
-        },
-        "state-2023": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_F3C341.csv",
-          "type": "characteristic",
-          "join": "HEROP_ID"
-        },
-        "state-2023__county-2023__zcta-2023": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_CB4682.csv",
-          "type": "characteristic",
-          "join": "HEROP_ID"
-        },
-        "state-2023__county-2018__zcta-2018__tract-2018": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_AE93AD.csv",
-          "type": "characteristic",
-          "join": "HEROP_ID"
-        },
-        "state-2023__county-2024": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_540278.csv",
-          "type": "characteristic",
-          "join": "HEROP_ID"
-        },
-        "state-2023__county-2023__zcta-2023__tract-2023": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_CD4334.csv",
-          "type": "characteristic",
-          "join": "HEROP_ID"
-        },
-        "state-2017": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_0B3344.csv",
+          "file": "_87D8DB.csv",
           "type": "characteristic",
           "join": "HEROP_ID"
         },
         "state-2018__county-2018__zcta-2018__tract-2018": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_0B0304.csv",
+          "file": "_D53A8A.csv",
           "type": "characteristic",
           "join": "HEROP_ID"
         },
-        "state-2022__county-2022": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_6001DB.csv",
-          "type": "characteristic",
-          "join": "HEROP_ID"
-        },
-        "state-2022__county-2019": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_0BE2D1.csv",
-          "type": "characteristic",
-          "join": "HEROP_ID"
-        },
-        "state-2023__county-2023__zcta-2018__tract-2023": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_9586CF.csv",
-          "type": "characteristic",
-          "join": "HEROP_ID"
-        },
-        "state-2021__county-2025": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_572CB9.csv",
+        "state-2023__county-2023__zcta-2023__tract-2023": {
+          "file": "_1019DE.csv",
           "type": "characteristic",
           "join": "HEROP_ID"
         },
         "state-2021": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_139E50.csv",
+          "file": "_89C07C.csv",
           "type": "characteristic",
           "join": "HEROP_ID"
         },
-        "state-2018__county-2018__tract-2018": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_274251.csv",
+        "state-2023": {
+          "file": "_FB2B28.csv",
           "type": "characteristic",
           "join": "HEROP_ID"
         },
-        "state-2020__county-2020": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_83A222.csv",
+        "state-2023__county-2018__zcta-2018__tract-2018": {
+          "file": "_F8A532.csv",
           "type": "characteristic",
           "join": "HEROP_ID"
         },
-        "state-providers-2010__county-providers-2010__tract-providers-2010": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_FCDB59.csv",
+        "state-2020": {
+          "file": "_21F42E.csv",
+          "type": "characteristic",
+          "join": "HEROP_ID"
+        },
+        "state-2023__county-2023__zcta-2018__tract-2023": {
+          "file": "_D23B08.csv",
+          "type": "characteristic",
+          "join": "HEROP_ID"
+        },
+        "state-2025__county-2025": {
+          "file": "_84CA2C.csv",
+          "type": "characteristic",
+          "join": "HEROP_ID"
+        },
+        "state-2024": {
+          "file": "_A34A52.csv",
+          "type": "characteristic",
+          "join": "HEROP_ID"
+        },
+        "state-2018__county-2023__zcta-2023__tract-2023": {
+          "file": "_791FC7.csv",
+          "type": "characteristic",
+          "join": "HEROP_ID"
+        },
+        "state-2023__county-2023__zcta-2023": {
+          "file": "_BAB1AF.csv",
+          "type": "characteristic",
+          "join": "HEROP_ID"
+        },
+        "state-2019": {
+          "file": "_12E4C3.csv",
           "type": "characteristic",
           "join": "HEROP_ID"
         },
         "state-providers-2010__county-ruca-2020__tract-sdoh-2014": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_9A9A5D.csv",
+          "file": "_A4C560.csv",
           "type": "characteristic",
           "join": "HEROP_ID"
         },
-        "state-2018": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_81DE18.csv",
-          "type": "characteristic",
-          "join": "HEROP_ID"
-        },
-        "state-2022__county-2021": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_1DA2D4.csv",
-          "type": "characteristic",
-          "join": "HEROP_ID"
-        },
-        "state-2025__county-2025__tract-2025": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_ED45A8.csv",
+        "state-2018__county-2018__tract-2018": {
+          "file": "_BEFFB7.csv",
           "type": "characteristic",
           "join": "HEROP_ID"
         },
         "state-2019__county-2019__zcta-2019__tract-2019": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_64AD7D.csv",
+          "file": "_540757.csv",
+          "type": "characteristic",
+          "join": "HEROP_ID"
+        },
+        "state-2022__county-2021": {
+          "file": "_A6F50F.csv",
+          "type": "characteristic",
+          "join": "HEROP_ID"
+        },
+        "state-2020__county-2020": {
+          "file": "_939331.csv",
+          "type": "characteristic",
+          "join": "HEROP_ID"
+        },
+        "state-2022__county-2022": {
+          "file": "_782758.csv",
+          "type": "characteristic",
+          "join": "HEROP_ID"
+        },
+        "state-2021__county-2025": {
+          "file": "_174540.csv",
+          "type": "characteristic",
+          "join": "HEROP_ID"
+        },
+        "state-2018": {
+          "file": "_AFFDC2.csv",
+          "type": "characteristic",
+          "join": "HEROP_ID"
+        },
+        "state-2025__county-2025__tract-2025": {
+          "file": "_CB929E.csv",
+          "type": "characteristic",
+          "join": "HEROP_ID"
+        },
+        "state-providers-2010__county-providers-2010__tract-providers-2010": {
+          "file": "_D5B7A2.csv",
+          "type": "characteristic",
+          "join": "HEROP_ID"
+        },
+        "state-2022__county-2024": {
+          "file": "_553D0C.csv",
+          "type": "characteristic",
+          "join": "HEROP_ID"
+        },
+        "state-2023__county-2024": {
+          "file": "_D1E13F.csv",
+          "type": "characteristic",
+          "join": "HEROP_ID"
+        },
+        "state-2022__county-2019": {
+          "file": "_A271A2.csv",
+          "type": "characteristic",
+          "join": "HEROP_ID"
+        },
+        "state-2024__county-2019": {
+          "file": "_3D7A89.csv",
           "type": "characteristic",
           "join": "HEROP_ID"
         }
@@ -165,168 +165,168 @@
         49.295128
       ],
       "tables": {
-        "state-2025__county-2025": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_8DEEF2.csv",
-          "type": "characteristic",
-          "join": "HEROP_ID"
-        },
-        "county-ruca-2020": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_BE5C46.csv",
-          "type": "characteristic",
-          "join": "HEROP_ID"
-        },
-        "state-2018__county-2023__zcta-2023__tract-2023": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_F1F8FE.csv",
-          "type": "characteristic",
-          "join": "HEROP_ID"
-        },
-        "county-2023__zcta-2023__tract-2023": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_32F430.csv",
-          "type": "characteristic",
-          "join": "HEROP_ID"
-        },
-        "state-2022__county-2024": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_B35A84.csv",
-          "type": "characteristic",
-          "join": "HEROP_ID"
-        },
-        "county-2020": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_32FEAF.csv",
-          "type": "characteristic",
-          "join": "HEROP_ID"
-        },
-        "state-2024__county-2019": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_31C3F4.csv",
-          "type": "characteristic",
-          "join": "HEROP_ID"
-        },
-        "state-2023__county-2023__zcta-2023": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_24EABF.csv",
-          "type": "characteristic",
-          "join": "HEROP_ID"
-        },
-        "county-2023": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_9B05CE.csv",
-          "type": "characteristic",
-          "join": "HEROP_ID"
-        },
-        "state-2023__county-2018__zcta-2018__tract-2018": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_90AF6C.csv",
-          "type": "characteristic",
-          "join": "HEROP_ID"
-        },
-        "state-2023__county-2024": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_111D79.csv",
+        "state-2018__county-2018__zcta-2018__tract-2018": {
+          "file": "_AB9A8C.csv",
           "type": "characteristic",
           "join": "HEROP_ID"
         },
         "state-2023__county-2023__zcta-2023__tract-2023": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_D8264E.csv",
+          "file": "_511A87.csv",
           "type": "characteristic",
           "join": "HEROP_ID"
         },
-        "county-providers-2010__tract-providers-2010": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_7841B5.csv",
-          "type": "characteristic",
-          "join": "HEROP_ID"
-        },
-        "state-2018__county-2018__zcta-2018__tract-2018": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_21D372.csv",
-          "type": "characteristic",
-          "join": "HEROP_ID"
-        },
-        "county-2018": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_004241.csv",
-          "type": "characteristic",
-          "join": "HEROP_ID"
-        },
-        "state-2022__county-2022": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_E916C8.csv",
-          "type": "characteristic",
-          "join": "HEROP_ID"
-        },
-        "county-2025": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_592F6E.csv",
-          "type": "characteristic",
-          "join": "HEROP_ID"
-        },
-        "state-2022__county-2019": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_1C40A9.csv",
+        "state-2023__county-2018__zcta-2018__tract-2018": {
+          "file": "_DF70B1.csv",
           "type": "characteristic",
           "join": "HEROP_ID"
         },
         "state-2023__county-2023__zcta-2018__tract-2023": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_529839.csv",
+          "file": "_598A6D.csv",
           "type": "characteristic",
           "join": "HEROP_ID"
         },
-        "county-2022__zcta-2022__tract-2022": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_ED4560.csv",
+        "county-2020": {
+          "file": "_87AA6A.csv",
           "type": "characteristic",
           "join": "HEROP_ID"
         },
-        "state-2021__county-2025": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_3D3EE6.csv",
+        "state-2025__county-2025": {
+          "file": "_1F346E.csv",
+          "type": "characteristic",
+          "join": "HEROP_ID"
+        },
+        "county-2025": {
+          "file": "_DD10D0.csv",
           "type": "characteristic",
           "join": "HEROP_ID"
         },
         "county-2025__zcta-2020__tract-2025": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_1E655D.csv",
+          "file": "_9A556A.csv",
           "type": "characteristic",
           "join": "HEROP_ID"
         },
-        "state-2018__county-2018__tract-2018": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_B554EE.csv",
+        "county-2018": {
+          "file": "_5896DB.csv",
           "type": "characteristic",
           "join": "HEROP_ID"
         },
-        "state-2020__county-2020": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_965641.csv",
+        "county-2023__zcta-2023__tract-2023": {
+          "file": "_1C92EB.csv",
           "type": "characteristic",
           "join": "HEROP_ID"
         },
-        "state-providers-2010__county-providers-2010__tract-providers-2010": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_1E87A6.csv",
-          "type": "characteristic",
-          "join": "HEROP_ID"
-        },
-        "state-providers-2010__county-ruca-2020__tract-sdoh-2014": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_7612CE.csv",
-          "type": "characteristic",
-          "join": "HEROP_ID"
-        },
-        "county-2015": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_B671C9.csv",
+        "state-2018__county-2023__zcta-2023__tract-2023": {
+          "file": "_37E1B0.csv",
           "type": "characteristic",
           "join": "HEROP_ID"
         },
         "county-2000": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_62D67C.csv",
+          "file": "_DD84C7.csv",
           "type": "characteristic",
           "join": "HEROP_ID"
         },
-        "county-2017": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_5EB023.csv",
+        "county-2015": {
+          "file": "_63EE9C.csv",
           "type": "characteristic",
           "join": "HEROP_ID"
         },
-        "county-2025__tract-2025": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_28A932.csv",
+        "state-2023__county-2023__zcta-2023": {
+          "file": "_8080FA.csv",
           "type": "characteristic",
           "join": "HEROP_ID"
         },
-        "state-2022__county-2021": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_A28E37.csv",
+        "state-providers-2010__county-ruca-2020__tract-sdoh-2014": {
+          "file": "_7588C8.csv",
           "type": "characteristic",
           "join": "HEROP_ID"
         },
-        "state-2025__county-2025__tract-2025": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_2D5E79.csv",
+        "state-2018__county-2018__tract-2018": {
+          "file": "_432D49.csv",
           "type": "characteristic",
           "join": "HEROP_ID"
         },
         "state-2019__county-2019__zcta-2019__tract-2019": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_5BC557.csv",
+          "file": "_D46676.csv",
+          "type": "characteristic",
+          "join": "HEROP_ID"
+        },
+        "state-2022__county-2021": {
+          "file": "_8FFF83.csv",
+          "type": "characteristic",
+          "join": "HEROP_ID"
+        },
+        "state-2020__county-2020": {
+          "file": "_683571.csv",
+          "type": "characteristic",
+          "join": "HEROP_ID"
+        },
+        "state-2022__county-2022": {
+          "file": "_54C26C.csv",
+          "type": "characteristic",
+          "join": "HEROP_ID"
+        },
+        "state-2021__county-2025": {
+          "file": "_6A953C.csv",
+          "type": "characteristic",
+          "join": "HEROP_ID"
+        },
+        "county-providers-2010__tract-providers-2010": {
+          "file": "_192523.csv",
+          "type": "characteristic",
+          "join": "HEROP_ID"
+        },
+        "county-2017": {
+          "file": "_27FF26.csv",
+          "type": "characteristic",
+          "join": "HEROP_ID"
+        },
+        "county-ruca-2020": {
+          "file": "_3969D3.csv",
+          "type": "characteristic",
+          "join": "HEROP_ID"
+        },
+        "county-2023": {
+          "file": "_24C851.csv",
+          "type": "characteristic",
+          "join": "HEROP_ID"
+        },
+        "county-2022__zcta-2022__tract-2022": {
+          "file": "_B3385A.csv",
+          "type": "characteristic",
+          "join": "HEROP_ID"
+        },
+        "county-2025__tract-2025": {
+          "file": "_ACB208.csv",
+          "type": "characteristic",
+          "join": "HEROP_ID"
+        },
+        "state-2025__county-2025__tract-2025": {
+          "file": "_8F6ADD.csv",
+          "type": "characteristic",
+          "join": "HEROP_ID"
+        },
+        "state-providers-2010__county-providers-2010__tract-providers-2010": {
+          "file": "_B9984E.csv",
+          "type": "characteristic",
+          "join": "HEROP_ID"
+        },
+        "state-2022__county-2024": {
+          "file": "_9E6D74.csv",
+          "type": "characteristic",
+          "join": "HEROP_ID"
+        },
+        "state-2023__county-2024": {
+          "file": "_EB2B1E.csv",
+          "type": "characteristic",
+          "join": "HEROP_ID"
+        },
+        "state-2022__county-2019": {
+          "file": "_197C66.csv",
+          "type": "characteristic",
+          "join": "HEROP_ID"
+        },
+        "state-2024__county-2019": {
+          "file": "_365119.csv",
           "type": "characteristic",
           "join": "HEROP_ID"
         }
@@ -345,73 +345,73 @@
         49.295128
       ],
       "tables": {
-        "state-2018__county-2023__zcta-2023__tract-2023": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_ACD5E4.csv",
-          "type": "characteristic",
-          "join": "HEROP_ID"
-        },
-        "county-2023__zcta-2023__tract-2023": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_F8B4E8.csv",
-          "type": "characteristic",
-          "join": "HEROP_ID"
-        },
-        "state-2023__county-2023__zcta-2023": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_21A978.csv",
-          "type": "characteristic",
-          "join": "HEROP_ID"
-        },
-        "state-2023__county-2018__zcta-2018__tract-2018": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_ADF02E.csv",
-          "type": "characteristic",
-          "join": "HEROP_ID"
-        },
-        "zcta-2025__tract-2025": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_03919C.csv",
+        "state-2018__county-2018__zcta-2018__tract-2018": {
+          "file": "_04AAB4.csv",
           "type": "characteristic",
           "join": "HEROP_ID"
         },
         "state-2023__county-2023__zcta-2023__tract-2023": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_820B6F.csv",
+          "file": "_5E6A1B.csv",
           "type": "characteristic",
           "join": "HEROP_ID"
         },
-        "state-2018__county-2018__zcta-2018__tract-2018": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_A5236D.csv",
-          "type": "characteristic",
-          "join": "HEROP_ID"
-        },
-        "zcta-ruca-2010__tract-ruca-2020": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_80D459.csv",
-          "type": "characteristic",
-          "join": "HEROP_ID"
-        },
-        "zcta-2020__tract-2025": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_8A1BEC.csv",
+        "state-2023__county-2018__zcta-2018__tract-2018": {
+          "file": "_0B3105.csv",
           "type": "characteristic",
           "join": "HEROP_ID"
         },
         "state-2023__county-2023__zcta-2018__tract-2023": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_6CCF9B.csv",
+          "file": "_063A96.csv",
           "type": "characteristic",
           "join": "HEROP_ID"
         },
-        "county-2022__zcta-2022__tract-2022": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_2F345C.csv",
+        "zcta-2020__tract-2025": {
+          "file": "_259237.csv",
+          "type": "characteristic",
+          "join": "HEROP_ID"
+        },
+        "zcta-2025__tract-2025": {
+          "file": "_881234.csv",
           "type": "characteristic",
           "join": "HEROP_ID"
         },
         "county-2025__zcta-2020__tract-2025": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_09B4C1.csv",
+          "file": "_F3A673.csv",
           "type": "characteristic",
           "join": "HEROP_ID"
         },
-        "zcta-ruca-2010": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_0FE8D1.csv",
+        "county-2023__zcta-2023__tract-2023": {
+          "file": "_292355.csv",
+          "type": "characteristic",
+          "join": "HEROP_ID"
+        },
+        "state-2018__county-2023__zcta-2023__tract-2023": {
+          "file": "_FF28E7.csv",
+          "type": "characteristic",
+          "join": "HEROP_ID"
+        },
+        "state-2023__county-2023__zcta-2023": {
+          "file": "_586A0E.csv",
           "type": "characteristic",
           "join": "HEROP_ID"
         },
         "state-2019__county-2019__zcta-2019__tract-2019": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_9164A5.csv",
+          "file": "_B332B4.csv",
+          "type": "characteristic",
+          "join": "HEROP_ID"
+        },
+        "zcta-ruca-2010__tract-ruca-2020": {
+          "file": "_12FE04.csv",
+          "type": "characteristic",
+          "join": "HEROP_ID"
+        },
+        "county-2022__zcta-2022__tract-2022": {
+          "file": "_55AA7A.csv",
+          "type": "characteristic",
+          "join": "HEROP_ID"
+        },
+        "zcta-ruca-2010": {
+          "file": "_C50592.csv",
           "type": "characteristic",
           "join": "HEROP_ID"
         }
@@ -430,48 +430,48 @@
         49.295128
       ],
       "tables": {
-        "tract-2020": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_70FE31.csv",
+        "state-2018__county-2018__zcta-2018__tract-2018": {
+          "file": "_AFB249.csv",
           "type": "characteristic",
           "join": "HEROP_ID"
         },
         "state-2023__county-2018__zcta-2018__tract-2018": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_D57E89.csv",
+          "file": "_41F4F2.csv",
           "type": "characteristic",
           "join": "HEROP_ID"
         },
-        "tract-sdoh-2014": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_3F1498.csv",
-          "type": "characteristic",
-          "join": "HEROP_ID"
-        },
-        "county-providers-2010__tract-providers-2010": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_67EC50.csv",
-          "type": "characteristic",
-          "join": "HEROP_ID"
-        },
-        "state-2018__county-2018__zcta-2018__tract-2018": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_8B5D2D.csv",
-          "type": "characteristic",
-          "join": "HEROP_ID"
-        },
-        "state-2018__county-2018__tract-2018": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_F8AF22.csv",
-          "type": "characteristic",
-          "join": "HEROP_ID"
-        },
-        "state-providers-2010__county-providers-2010__tract-providers-2010": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_1AEC69.csv",
+        "tract-2020": {
+          "file": "_6A6143.csv",
           "type": "characteristic",
           "join": "HEROP_ID"
         },
         "state-providers-2010__county-ruca-2020__tract-sdoh-2014": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_A79AF6.csv",
+          "file": "_97B35B.csv",
+          "type": "characteristic",
+          "join": "HEROP_ID"
+        },
+        "state-2018__county-2018__tract-2018": {
+          "file": "_4F194D.csv",
+          "type": "characteristic",
+          "join": "HEROP_ID"
+        },
+        "tract-sdoh-2014": {
+          "file": "_8CC3D0.csv",
           "type": "characteristic",
           "join": "HEROP_ID"
         },
         "state-2019__county-2019__zcta-2019__tract-2019": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_ED32C7.csv",
+          "file": "_ADF1EA.csv",
+          "type": "characteristic",
+          "join": "HEROP_ID"
+        },
+        "county-providers-2010__tract-providers-2010": {
+          "file": "_038F2A.csv",
+          "type": "characteristic",
+          "join": "HEROP_ID"
+        },
+        "state-providers-2010__county-providers-2010__tract-providers-2010": {
+          "file": "_74A3FB.csv",
           "type": "characteristic",
           "join": "HEROP_ID"
         }
@@ -490,68 +490,68 @@
         49.295128
       ],
       "tables": {
-        "state-2018__county-2023__zcta-2023__tract-2023": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_5619CB.csv",
-          "type": "characteristic",
-          "join": "HEROP_ID"
-        },
-        "county-2023__zcta-2023__tract-2023": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_E6421D.csv",
-          "type": "characteristic",
-          "join": "HEROP_ID"
-        },
-        "tract-2025": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_421187.csv",
-          "type": "characteristic",
-          "join": "HEROP_ID"
-        },
-        "zcta-2025__tract-2025": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_7FED7B.csv",
-          "type": "characteristic",
-          "join": "HEROP_ID"
-        },
-        "tract-2023": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_37EE67.csv",
-          "type": "characteristic",
-          "join": "HEROP_ID"
-        },
         "state-2023__county-2023__zcta-2023__tract-2023": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_E4EE25.csv",
-          "type": "characteristic",
-          "join": "HEROP_ID"
-        },
-        "zcta-ruca-2010__tract-ruca-2020": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_E01DD7.csv",
-          "type": "characteristic",
-          "join": "HEROP_ID"
-        },
-        "zcta-2020__tract-2025": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_9C435F.csv",
+          "file": "_7B5223.csv",
           "type": "characteristic",
           "join": "HEROP_ID"
         },
         "state-2023__county-2023__zcta-2018__tract-2023": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_31CF1F.csv",
+          "file": "_46E7E4.csv",
           "type": "characteristic",
           "join": "HEROP_ID"
         },
-        "county-2022__zcta-2022__tract-2022": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_2D3C4F.csv",
+        "zcta-2020__tract-2025": {
+          "file": "_190CA5.csv",
+          "type": "characteristic",
+          "join": "HEROP_ID"
+        },
+        "zcta-2025__tract-2025": {
+          "file": "_8705A4.csv",
+          "type": "characteristic",
+          "join": "HEROP_ID"
+        },
+        "tract-2025": {
+          "file": "_1C7F35.csv",
           "type": "characteristic",
           "join": "HEROP_ID"
         },
         "county-2025__zcta-2020__tract-2025": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_659997.csv",
+          "file": "_A60D80.csv",
+          "type": "characteristic",
+          "join": "HEROP_ID"
+        },
+        "county-2023__zcta-2023__tract-2023": {
+          "file": "_C3B13F.csv",
+          "type": "characteristic",
+          "join": "HEROP_ID"
+        },
+        "state-2018__county-2023__zcta-2023__tract-2023": {
+          "file": "_46B93A.csv",
+          "type": "characteristic",
+          "join": "HEROP_ID"
+        },
+        "tract-2023": {
+          "file": "_34DAB3.csv",
+          "type": "characteristic",
+          "join": "HEROP_ID"
+        },
+        "zcta-ruca-2010__tract-ruca-2020": {
+          "file": "_29E976.csv",
+          "type": "characteristic",
+          "join": "HEROP_ID"
+        },
+        "county-2022__zcta-2022__tract-2022": {
+          "file": "_B0A016.csv",
           "type": "characteristic",
           "join": "HEROP_ID"
         },
         "county-2025__tract-2025": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_33F828.csv",
+          "file": "_A7C70E.csv",
           "type": "characteristic",
           "join": "HEROP_ID"
         },
         "state-2025__county-2025__tract-2025": {
-          "file": "https://oeps-geodata.s3.us-east-2.amazonaws.com/explorer/csvs/_8C1CF9.csv",
+          "file": "_AA8035.csv",
           "type": "characteristic",
           "join": "HEROP_ID"
         }

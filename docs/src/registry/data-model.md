@@ -126,7 +126,7 @@ An example metadata entry looks like this:
 ```json
 {
   "id": "Access_MOUDs",
-  "theme": "Environment",
+  "theme": "Spatial Access",
   "construct": "Spatial Access to MOUDs",
   "proxy": "Spatial access metrics... (this is a description of the variables themselves)",
   "url": "https://github.com/healthyregions/oeps/blob/main/metadata/Access_MOUDs.md",
