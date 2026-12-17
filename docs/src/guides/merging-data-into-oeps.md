@@ -157,10 +157,8 @@ Because changes have been made to data and the registry:
 
 Google BigQuery tables should be updated:
 
-- [Sync data to BigQuery](./interacting-with-bigquery.md#uploading-tables)
-
-!!! warning
-    The Google BigQuery process has not been updated since recent data model changes and may not be fully functional.
+- On `main`, [Generate Derived Data](https://github.com/healthyregions/oeps/actions/workflows/generate_derived_data.yml) runs `flask bigquery-upload --overwrite` when registry or CSV paths change (see [automated uploads](./interacting-with-bigquery.md#automated-table-uploads-in-cicd)).
+- For a one-off local sync, see [Uploading Tables](./interacting-with-bigquery.md#uploading-tables).
 
 If data has been added that needs to be included in existing data packages:
 
