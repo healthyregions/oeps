@@ -67,14 +67,17 @@ export default function About() {
         <div className="col-xs-12 col-md-8 col-lg-9">
         <p>
         Data included in the OEPS is grouped thematically for ease of exploration, indices development, and model integration.
-        Data is stratfied across six themes:
+        Data is stratified across eight themes:
         </p>
         <ul>
+        <li> <b>Geography:</b> Geographic boundary files and join identifiers </li>
         <li> <b>Social:</b> Household Characteristics, Demographic measures, Race and Ethnicity, Disability measures, Incarceration rates, Veteran population, Educational Characteristics, Residential Segregation Measures, and Community Overlay Variables </li>
-        <li> <b>Economic:</b> Employment Trends, Poverty Measures, and Income Inequality</li>
-        <li> <b>Environment:</b> Access to Healthcare Providers, Housing Characteristics, Internet Access, Greenspace Measures, Urbanicity/Rurality, and Alchohol Outlet Density </li>
+        <li> <b>Environment:</b> Housing Characteristics, Greenspace Measures, Urbanicity/Rurality, and Alcohol Outlet Density </li>
+        <li> <b>Spatial Access:</b> Spatial access metrics to MOUDs, hospitals, pharmacies, mental health providers, HIV/HCV testing, FQHCs, substance use treatment, syringe services programs, and healthcare provider density </li>
+        <li> <b>Economic:</b> Employment Trends, Poverty Measures, Income Inequality, and Internet Access </li>
         <li> <b>Policy:</b> State, county, and local policies that may influence access to treatment and/or criminal justice </li>
-        <li> <b>Outcomes:</b> Opioid Indicators and Hepatitis C Rate measures</li>
+        <li> <b>Outcome:</b> Opioid Indicators and Hepatitis C Rate measures</li>
+        <li> <b>Composite:</b> Social Vulnerability and related composite indices </li>
 
         </ul>
         <p> <i>Note: Historic Covid-19 data was moved to the <a href="https://www.USCovidAtlas.org">US COVID Atlas</a> --

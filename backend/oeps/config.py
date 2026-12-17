@@ -15,6 +15,7 @@ THEME_ORDER = [
     "Geography",
     "Social",
     "Environment",
+    "Spatial Access",
     "Economic",
     "Policy",
     "Outcome",

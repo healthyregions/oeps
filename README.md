@@ -25,7 +25,7 @@ OEPS provides access to data at multiple spatial scales, from U.S. states down t
 
 ![](./explorer/public/images/logo-factors.png)
 
-Variable constructs have been grouped thematically to highlight the multi-dimensional risk environment of opioid use in justice populations.  The variable themes are: **Geography, Social, Environment, Economic, Policy, Outcome,** and **Composite**.
+Variable constructs have been grouped thematically to highlight the multi-dimensional risk environment of opioid use in justice populations.  The variable themes are: **Geography, Social, Environment, Spatial Access, Economic, Policy, Outcome,** and **Composite**.
 
 ## Credits
 

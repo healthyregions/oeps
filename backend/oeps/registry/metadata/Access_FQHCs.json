@@ -1,6 +1,6 @@
 {
   "name": "Access_FQHCs",
-  "theme": "Environment",
+  "theme": "Spatial Access",
   "construct": "Spatial access to Federally Qualified Health Centers (FQHCs)",
   "proxy": "Spatial access metrics to Federally Qualified Health Centers (Minimum Distance, Travel Time, Count Within Threshold, with & without Impedance)",
   "url": "https://github.com/healthyregions/oeps/blob/main/metadata/Access_FQHCs.md",

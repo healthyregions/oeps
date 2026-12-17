@@ -24,7 +24,7 @@ from oeps.clients.state_filter import (
     state_names,
     zcta_codes_for_states,
 )
-from oeps.config import DATA_DIR, REGISTRY_DIR
+from oeps.config import DATA_DIR, REGISTRY_DIR, THEME_ORDER
 from oeps.handlers import Registry
 
 SAFE_COLUMN = re.compile(r"^[A-Za-z_][A-Za-z0-9_]*$")
@@ -46,17 +46,7 @@ GEOGRAPHY_CODE_COLUMN = {
 }
 
 ALLOWED_SCALES = frozenset(SCALE_TO_PREFIX.keys())
-ALLOWED_THEMES = frozenset(
-    {
-        "Geography",
-        "Social",
-        "Environment",
-        "Economic",
-        "Policy",
-        "Outcome",
-        "Composite",
-    }
-)
+ALLOWED_THEMES = frozenset(THEME_ORDER)
 
 # Interactive download eras (Marynia): Historic + Data Suite packages.
 # Suite eras also pull a few out-of-zip table years until packages are cleaned up.

@@ -1,6 +1,6 @@
 {
   "name": "Access_SSP",
-  "theme": "Environment",
+  "theme": "Spatial Access",
   "construct": "Spatial access to Syringe Services Programs",
   "proxy": "Travel time to Syringe Services Programs",
   "url": "https://github.com/healthyregions/oeps/blob/nasen_ssp/metadata/Access_SSP.md",
